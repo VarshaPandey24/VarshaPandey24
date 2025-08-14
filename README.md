@@ -10,12 +10,12 @@ I'm currently a student pursuing a **Bachelor of Technology** in **Computer Scie
 
 **Languages:**  
 - Python  
-- C++  
+- C++
+- JAVA 
 
 **Backend & Databases:**  
 - Django  
-- PostgreSQL  
-- SQL  
+- PostgreSQL   
 - MySQL  
 
 **AI/ML:**  
@@ -44,7 +44,8 @@ A full-stack learning platform built with Django and PostgreSQL.
 
 - Developed a learning platform with **separate dashboards** for instructors and students.  
 - Integrated an **AI chatbot** using the OpenAI API to provide instant answers and course recommendations, improving engagement by over **30%**.  
-- Deployed the application on **Render**, securing API keys with environment variables.  
+- Deployed the application on **Render**, securing API keys with environment variables.
+- Deployed Link - [LMS Website](https://ai-powered-learning-management-system.onrender.com)
 
 ---
 
@@ -54,7 +55,7 @@ A full-stack web application that leverages machine learning to analyze and clas
 - Built a web app using Django to analyze **2,000+ comments** and classify them as positive, negative, or neutral.  
 - Generated **PDF reports** using FPDF with a single-click download option for users.  
 - Utilized **VADER (NLTK)** for sentiment analysis and created visualizations with Matplotlib and Seaborn.  
-
+- Deployed Link: [YT Sentiment Analyzer](https://youtube-comment-analyzer-dcgl.onrender.com)
 ---
 
 ## 💼 Professional Experience
